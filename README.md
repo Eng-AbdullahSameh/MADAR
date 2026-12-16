@@ -64,7 +64,7 @@ Make sure you have the following installed:
 Clone the repository:
 
 ```bash
-git clone https://github.com/AbdullahSameh10/MADAR.git
+git clone https://github.com/Eng-AbdullahSameh/MADAR.git
 cd MADAR
 ```
 
@@ -145,4 +145,4 @@ If you intend to open-source MADAR for reuse, consider adding an appropriate lic
 
 **Abdullah Sameh**
 
-GitHub: https://github.com/AbdullahSameh10
+GitHub: https://github.com/Eng-AbdullahSameh
